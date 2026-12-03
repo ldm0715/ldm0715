@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="180" viewBox="0 0 400 180" role="img"><style>@media (prefers-color-scheme:dark){text[fill="#1F2328"]{fill:#E6EDF3}text[fill="#59636E"]{fill:#8B949E}text[fill="#0969DA"]{fill:#58A6FF}line[stroke="#D0D7DE"]{stroke:#30363D}}</style>
 <text x="22" y="38" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" fill="#0969DA" text-anchor="start" letter-spacing="1">常用语言</text>
-<path d="M 100 98 L 100.00 42.00 A 56 56 0 0 1 136.50 140.47 Z" fill="#178600"/>
-<path d="M 100 98 L 136.50 140.47 A 56 56 0 0 1 88.27 152.76 Z" fill="#00B4AB"/>
-<path d="M 100 98 L 88.27 152.76 A 56 56 0 0 1 55.29 131.73 Z" fill="#CE422B"/>
-<path d="M 100 98 L 55.29 131.73 A 56 56 0 0 1 44.07 95.15 Z" fill="#3178C6"/>
-<path d="M 100 98 L 44.07 95.15 A 56 56 0 0 1 55.27 64.31 Z" fill="#3572A5"/>
-<path d="M 100 98 L 55.27 64.31 A 56 56 0 0 1 75.09 47.85 Z" fill="#F1E05A"/>
-<path d="M 100 98 L 75.09 47.85 A 56 56 0 0 1 100.00 42.00 Z" fill="#C9BCA8"/>
+<path d="M 100 98 L 100.00 42.00 A 56 56 0 0 1 135.12 141.62 Z" fill="#178600"/>
+<path d="M 100 98 L 135.12 141.62 A 56 56 0 0 1 86.98 152.47 Z" fill="#00B4AB"/>
+<path d="M 100 98 L 86.98 152.47 A 56 56 0 0 1 54.72 130.95 Z" fill="#CE422B"/>
+<path d="M 100 98 L 54.72 130.95 A 56 56 0 0 1 44.11 94.52 Z" fill="#3178C6"/>
+<path d="M 100 98 L 44.11 94.52 A 56 56 0 0 1 55.47 64.04 Z" fill="#3572A5"/>
+<path d="M 100 98 L 55.47 64.04 A 56 56 0 0 1 75.18 47.80 Z" fill="#F1E05A"/>
+<path d="M 100 98 L 75.18 47.80 A 56 56 0 0 1 100.00 42.00 Z" fill="#C9BCA8"/>
 <rect x="176" y="52" width="11" height="11" rx="3" fill="#178600"/>
 <text x="195" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#1F2328" text-anchor="start">C#</text>
-<text x="374" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#59636E" text-anchor="end">38.7%</text>
+<text x="374" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#59636E" text-anchor="end">39.2%</text>
 <rect x="176" y="69" width="11" height="11" rx="3" fill="#00B4AB"/>
 <text x="195" y="79" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#1F2328" text-anchor="start">Dart</text>
-<text x="374" y="79" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#59636E" text-anchor="end">14.7%</text>
+<text x="374" y="79" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#59636E" text-anchor="end">14.5%</text>
 <rect x="176" y="86" width="11" height="11" rx="3" fill="#CE422B"/>
 <text x="195" y="96" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#1F2328" text-anchor="start">Rust</text>
-<text x="374" y="96" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#59636E" text-anchor="end">11.4%</text>
+<text x="374" y="96" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#59636E" text-anchor="end">11.3%</text>
 <rect x="176" y="103" width="11" height="11" rx="3" fill="#3178C6"/>
 <text x="195" y="113" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#1F2328" text-anchor="start">TypeScript</text>
-<text x="374" y="113" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#59636E" text-anchor="end">11.1%</text>
+<text x="374" y="113" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#59636E" text-anchor="end">11.0%</text>
 <rect x="176" y="120" width="11" height="11" rx="3" fill="#3572A5"/>
 <text x="195" y="130" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#1F2328" text-anchor="start">Python</text>
-<text x="374" y="130" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#59636E" text-anchor="end">9.5%</text>
+<text x="374" y="130" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#59636E" text-anchor="end">9.4%</text>
 <rect x="176" y="137" width="11" height="11" rx="3" fill="#F1E05A"/>
 <text x="195" y="147" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#1F2328" text-anchor="start">JavaScript</text>
-<text x="374" y="147" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#59636E" text-anchor="end">7.4%</text>
+<text x="374" y="147" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#59636E" text-anchor="end">7.3%</text>
 <rect x="176" y="154" width="11" height="11" rx="3" fill="#C9BCA8"/>
 <text x="195" y="164" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#1F2328" text-anchor="start">其他</text>
 <text x="374" y="164" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#59636E" text-anchor="end">7.3%</text>
