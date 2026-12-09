@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 392" width="420" height="392" role="img" aria-label="gcnanmu — tree ~/craft">
+  <defs>
+    <filter id="winShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131720"/>
+      <stop offset="55%" stop-color="#0E1117"/>
+      <stop offset="100%" stop-color="#0A0C10"/>
+    </linearGradient>
+
+    <radialGradient id="screenSheen" cx="18%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.065"/>
+      <stop offset="55%" stop-color="#E59876" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#0A0C10" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F2430"/>
+      <stop offset="100%" stop-color="#161A23"/>
+    </linearGradient>
+
+    <linearGradient id="rimGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#454E60"/>
+      <stop offset="22%" stop-color="#2A3140"/>
+      <stop offset="100%" stop-color="#1C212B"/>
+    </linearGradient>
+
+    <linearGradient id="topSpec" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+
+    <radialGradient id="dotRed" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FF7B72"/>
+      <stop offset="65%" stop-color="#E05A50"/>
+      <stop offset="100%" stop-color="#A83830"/>
+    </radialGradient>
+    <radialGradient id="dotYellow" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#F6CE78"/>
+      <stop offset="65%" stop-color="#D9A74A"/>
+      <stop offset="100%" stop-color="#9E7324"/>
+    </radialGradient>
+    <radialGradient id="dotGreen" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#7EE29A"/>
+      <stop offset="65%" stop-color="#45B769"/>
+      <stop offset="100%" stop-color="#287D44"/>
+    </radialGradient>
+
+    <clipPath id="winClip">
+      <rect x="8" y="6" width="404" height="374" rx="12"/>
+    </clipPath>
+
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      }
+      .sans {
+        font-family: 'PingFang SC', 'Microsoft YaHei UI', 'Hiragino Sans GB', 'Noto Sans CJK SC', system-ui, -apple-system, sans-serif;
+      }
+    </style>
+  </defs>
+
+  <g filter="url(#winShadow)">
+    <g clip-path="url(#winClip)">
+      <!-- Screen surface -->
+      <rect x="8" y="6" width="404" height="374" fill="url(#bgGrad)"/>
+      <rect x="8" y="6" width="404" height="220" fill="url(#screenSheen)"/>
+
+      <!-- Titlebar -->
+      <rect x="8" y="6" width="404" height="36" fill="url(#titleGrad)"/>
+      <line x1="8" y1="42" x2="412" y2="42" stroke="#080A0E" stroke-width="1"/>
+      <line x1="8" y1="43" x2="412" y2="43" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+      <line x1="20" y1="7" x2="400" y2="7" stroke="url(#topSpec)" stroke-width="1"/>
+
+      <!-- Traffic lights -->
+      <circle cx="28" cy="24" r="5" fill="url(#dotRed)" stroke="#5E1D18" stroke-width="0.6"/>
+      <circle cx="45" cy="24" r="5" fill="url(#dotYellow)" stroke="#614612" stroke-width="0.6"/>
+      <circle cx="62" cy="24" r="5" fill="url(#dotGreen)" stroke="#184C28" stroke-width="0.6"/>
+
+      <text x="210" y="28.5" text-anchor="middle" class="mono" font-size="12.5" fill="#9AA7B8">gcnanmu — ~/craft</text>
+      <text x="392" y="28.5" text-anchor="end" class="mono" font-size="11.5" fill="#64748B">zsh</text>
+
+      <!-- 1. tree -L 1 -->
+      <text x="28" y="74" class="mono" font-size="13.5">
+        <tspan fill="#7DD3FC">~/craft</tspan>
+        <tspan dx="6" fill="#6EE7B7">❯</tspan>
+        <tspan dx="6" fill="#F8FAFC">tree -L 1</tspan>
+      </text>
+
+      <text x="28" y="98" class="mono" font-size="13.5" font-weight="700" fill="#7DD3FC">.</text>
+
+      <!-- Tree lines -->
+      <path d="M 33 105 L 33 265 Q 33 268 36 268 L 50 268" fill="none" stroke="#3F4B60" stroke-width="1.5"/>
+      <line x1="33" y1="120" x2="50" y2="120" stroke="#3F4B60" stroke-width="1.5"/>
+      <line x1="33" y1="194" x2="50" y2="194" stroke="#3F4B60" stroke-width="1.5"/>
+
+      <!-- Dir 1: clients/ -->
+      <text x="58" y="124" class="mono" font-size="14" font-weight="700" fill="#F0A583">clients/</text>
+      <text x="136" y="124" class="sans" font-size="14" font-weight="600" fill="#F8FAFC">第三方客户端</text>
+      <text x="58" y="145" class="sans" font-size="13.5" fill="#CBD5E1">按原生交互重写音乐与漫画阅读体验</text>
+      <text x="58" y="164" class="mono" font-size="12.5" fill="#94A3B8">
+        <tspan fill="#475569">└─</tspan>
+        <tspan dx="6">bowen_music</tspan>
+        <tspan dx="8" fill="#475569">/</tspan>
+        <tspan dx="8">nekotoon</tspan>
+      </text>
+
+      <!-- Dir 2: desktop/ -->
+      <text x="58" y="198" class="mono" font-size="14" font-weight="700" fill="#F0A583">desktop/</text>
+      <text x="136" y="198" class="sans" font-size="14" font-weight="600" fill="#F8FAFC">Windows 桌面工具</text>
+      <text x="58" y="219" class="sans" font-size="13.5" fill="#CBD5E1">灵动岛、本地表情包管理、B 站表情包下载</text>
+      <text x="58" y="238" class="mono" font-size="12.5" fill="#94A3B8">
+        <tspan fill="#475569">└─</tspan>
+        <tspan dx="6">gudong</tspan>
+        <tspan dx="8" fill="#475569">/</tspan>
+        <tspan dx="8">emobox</tspan>
+        <tspan dx="8" fill="#475569">/</tspan>
+        <tspan dx="8">BiliEmojiDD</tspan>
+      </text>
+
+      <!-- Dir 3: web/ -->
+      <text x="58" y="272" class="mono" font-size="14" font-weight="700" fill="#F0A583">web/</text>
+      <text x="136" y="272" class="sans" font-size="14" font-weight="600" fill="#F8FAFC">博客主题与脚本</text>
+      <text x="58" y="293" class="sans" font-size="13.5" fill="#CBD5E1">维护中文博客主题，写日常效率用户脚本</text>
+      <text x="58" y="312" class="mono" font-size="12.5" fill="#94A3B8">
+        <tspan fill="#475569">└─</tspan>
+        <tspan dx="6">xuanzhi</tspan>
+        <tspan dx="8" fill="#475569">/</tspan>
+        <tspan dx="8">blog</tspan>
+        <tspan dx="8" fill="#475569">/</tspan>
+        <tspan dx="8">dailyOpenSites</tspan>
+      </text>
+
+      <!-- 2. Live prompt -->
+      <text x="28" y="352" class="mono" font-size="12.5">
+        <tspan fill="#7DD3FC">~/craft</tspan>
+        <tspan dx="5" fill="#6EE7B7">❯</tspan>
+        <tspan dx="5" fill="#F8FAFC">open</tspan>
+        <tspan dx="5" fill="#CBD5E1" text-decoration="underline">https://ldm0715.github.io</tspan>
+        <tspan dx="5" fill="#F0A583">█<animate attributeName="opacity" values="1;1;0.12;0.12;1" keyTimes="0;0.48;0.54;0.94;1" dur="1.15s" repeatCount="indefinite"/></tspan>
+      </text>
+    </g>
+
+    <!-- Metallic border -->
+    <rect x="8.5" y="6.5" width="403" height="373" rx="12" fill="none" stroke="url(#rimGrad)" stroke-width="1"/>
+  </g>
+</svg>
